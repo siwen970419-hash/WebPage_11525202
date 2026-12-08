@@ -1,4 +1,4 @@
-﻿(() => {
+(() => {
   const toggle = document.querySelector('.menu-toggle');
   const nav = document.querySelector('#primary-nav');
   if (!toggle || !nav) return;
